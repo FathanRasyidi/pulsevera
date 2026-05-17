@@ -1,0 +1,27 @@
+# Data files — simpan di Google Drive, bukan GitHub
+data/
+dataset.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Claude Code (internal tool)
+.claude/
+CLAUDE.md
+Project Plan - CC26-PRU439 .md
